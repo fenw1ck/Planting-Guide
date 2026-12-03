@@ -10,16 +10,16 @@ Status key: ✅ done · 🔜 next · 📋 planned · ❓ waiting on a decision
 5. **Bed shapes:** rectangle, L-shape, circle and sets of raised beds.
 6. **Build order:** (1) quick fixes → (2) named builds + Place-in-planner pop-up → (3) Calendar tab → (4) structures, shade, fences → (5) interactive 3D → (6) data expansion, Techniques tab, native/invasive filters.
 
-## 1. Quick fixes — 🔜 in progress
+## 1. Quick fixes — ✅ done (found built in index.html, 2026-12-02)
 - **Wording:** "Tight with X" (a spacing warning) becomes "Too close to X". Companion notes become "Grows well near X".
 - **Season length:** red if days to maturity are more than the days in the season; amber if the margin is under 2 weeks.
 - **Grow light** setting when Indoors is chosen (none / hours per day). The light check uses it.
 
-## 2. Builds — 🔜 in progress
+## 2. Builds — ✅ done (v0.6; see README)
 - Named builds ("Veg garden", "Front flower bed"), each with its own bed size, conditions and plant list. Saved in the browser, with export/import as a file.
 - **Find → "Place in planner"** opens a pop-up: "Add n × [plant] to [current build]" or "Start a fresh build" (both ask for n).
 
-## 3. Calendar tab
+## 3. Calendar tab — 🔜 next
 - A weekly itinerary built from the current build: sow/transplant, harden off, trellis, prune, water (preferred and minimum), harvest (once or repeating), frost-check reminders. One combined entry per week, e.g. "Transplant cabbage, broccoli, kale into main garden. Lettuce and radish seedlings into trays. Water seedlings daily, main garden every 3 days. Check frost forecast before planting."
 - Each task has a done checkbox and "delay by n days", which shifts the tasks that depend on it.
 - Export to a phone calendar (.ics).
